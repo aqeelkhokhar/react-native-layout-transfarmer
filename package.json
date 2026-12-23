@@ -1,6 +1,6 @@
 {
   "name": "react-native-layout-transfarmer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Responsive scaling for React Native that adapts to the screen, plus the layout transform math canvas and editor apps need. Pure JavaScript, zero dependencies, works in Expo Go.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
