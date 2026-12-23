@@ -323,6 +323,10 @@ See the [contributing guide](CONTRIBUTING.md).
 
 Special thanks to **Sohail Muhabbat Ali** ([GitHub](https://github.com/sohail-mohabbatali)) for his invaluable contributions as an Engineering Manager in developing this package. His guidance and expertise were instrumental in bringing this project to fruition.
 
+## Author
+
+Built by [Aqeel Ahmad](https://aqeelahmad.dev/?ref=npm), a senior React Native engineer. Need help with a React Native or Expo app? [See my work](https://aqeelahmad.dev/work?ref=npm).
+
 ## License
 
 MIT
